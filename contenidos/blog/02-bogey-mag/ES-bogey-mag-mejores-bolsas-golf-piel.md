@@ -19,7 +19,7 @@ Nota: la keyword transaccional "bolsas de golf de piel" la trabaja la categoría
 
 Fuente: artículo de Bogey Mag del 31/01/2019 (texto facilitado por el usuario). Citas traducidas del inglés. Se publica en 2026, por lo que el texto lo trata como un reconocimiento pasado. Por decisión del cliente/agencia no se nombra a las demás marcas de la lista.
 
-Marcadores `{PENDIENTE}`: aparecen resaltados en el Word para el cliente y no salen en el HTML.
+Aprobado por el cliente en la tarea T-00768 (14/12/2026). Cita y datos de fabricación facilitados por el cliente en esa tarea (texto corregido: erratas y "en estos últimos 8 años" → sin cifra, ya que desde 2019 van 7).
 
 ---
 
@@ -43,7 +43,9 @@ En cuanto al golf, el texto situaba el inicio de nuestra aventura en 1996, con u
 
 La idea de fondo de aquel artículo no ha cambiado: una bolsa de golf de piel bien hecha no se sustituye cada temporada, sino que gana carácter con el uso. Desde 2019 nuestra colección ha crecido con nuevos modelos para carro, para viaje, para mujer o combinados con lona, pero la forma de hacerlos sigue siendo la misma: a mano y en Ubrique.
 
-{PENDIENTE: cita breve de Jesús Moreno Sánchez (2-3 líneas) sobre lo que supuso aparecer en la lista de Bogey Mag o sobre qué hace que una bolsa de golf de piel dure muchos años.}
+> *«Nuestra aparición en Bogey Mag fue importante porque dio aún más visibilidad a nuestras bolsas de golf a nivel mundial. Muchos profesionales y tiendas de golf europeas se interesaron por nuestra colección. Desde entonces hemos trabajado en la mejora continua de todas nuestras bolsas y las hemos mejorado considerablemente. Nuestro objetivo principal es que sean prácticas en el césped y que tengan una vida útil superior a los 20 años.»*
+>
+> — Jesús Moreno Sánchez, técnico de Operaciones de Real Leather Studio
 
 ## Desde 1996 fabricando bolsas de golf de piel
 
@@ -58,7 +60,7 @@ Te contamos esa historia en [Real Leather Studio y el golf](https://rls-art.com/
 - **Curtición ecológica.** Nuestros proveedores trabajan con un proceso de curtición ecológico y conforme a la normativa europea sobre aditivos químicos.
 - **Cremalleras YKK.** Usamos cremalleras y cursores YKK de primera calidad.
 
-{PENDIENTE: 2-3 datos del proceso de fabricación de una bolsa de golf (número aproximado de piezas, tipo de costura, horas de trabajo o pasos principales) para añadir aquí un párrafo.}
+El trabajo que hay detrás de cada bolsa depende del modelo. Nuestra bolsa tipo Sunday se compone de más de 16 piezas y requiere más de 28 horas de trabajo; nuestro modelo Premium supera las 27 piezas y lleva unas 52 horas.
 
 ![Manos de un maestro artesano montando el fondo de una bolsa de golf de piel en el taller de Ubrique](https://rls-art.com/wp-content/uploads/2026/11/montaje-fondo-bolsa-golf-piel-ubrique.webp){IMG=taller}
 
@@ -88,6 +90,9 @@ Se fabrican a mano en nuestro taller de Ubrique (Cádiz).
 
 **¿Qué piel utilizáis en vuestras bolsas de golf?**
 La que más empleamos es piel de vaca de muy alta calidad, de origen 100 % europeo y con un proceso de curtición ecológico.
+
+**¿Cuántas horas lleva fabricar una bolsa de golf de piel?**
+Depende del modelo: nuestra bolsa tipo Sunday requiere más de 28 horas de trabajo y más de 16 piezas, y nuestro modelo Premium, unas 52 horas y más de 27 piezas.
 
 **¿Desde cuándo fabricáis bolsas de golf de piel?**
 Desde 1996. Un año después, nuestra gama se vio refrendada en la XXXII Ryder Cup de Valderrama.
